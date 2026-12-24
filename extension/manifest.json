@@ -1,0 +1,20 @@
+﻿{
+  "manifest_version": 3,
+  "name": "YT Playlist to NotebookLM",
+  "version": "1.0",
+  "description": "Copies all video URLs from a YouTube playlist for instant pasting into NotebookLM.",
+  "permissions": ["activeTab", "scripting", "clipboardWrite"],
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  }
+}
