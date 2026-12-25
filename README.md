@@ -5,7 +5,7 @@ Extract every video URL from any YouTube playlist and copy them straight to your
 ## Browser Extension (Recommended)
 1-click extraction right inside your browser—100% client-side, zero tracking.
 
-* **Microsoft Edge (1-click install):** [YT Playlist to NotebookLM on Edge Add-ons Store](YOUR_EDGE_STORE_URL)
+* **Microsoft Edge (1-click install):** [YT Playlist to NotebookLM on Edge Add-ons Store](https://microsoftedge.microsoft.com/addons/detail/yt-playlist-to-notebooklm/jiphdljpjjnleenjkgakhalnbgiifffa)
 * **Chrome / Brave (manual install):** Download this repo, open `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, and select the `extension/` folder.
 
 ### How to use the extension
@@ -18,7 +18,7 @@ Extract every video URL from any YouTube playlist and copy them straight to your
 Prefer the terminal? Run the Python script directly with `yt-dlp`:
 
 ## If this tool saved you some time, you can support the project here:
-buymeacoffee.com/ashhar996ar
+** [Buy Me a Coffee](buymeacoffee.com/ashhar996ar)
 
 ```bash
 pip install -r requirements.txt
